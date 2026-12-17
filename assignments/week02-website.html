@@ -8,12 +8,12 @@
     <link rel="stylesheet" href="../style.css">
 </head>
 
-<body>
+<body class="website-page">
 
-<header>
+<header class="header website-header">
     <a href="../index.html" class="logo">REGINA<span>.</span></a>
 
-    <nav>
+    <nav class="navbar">
         <a href="../index.html">Home</a>
         <a href="../about%20me/about.html">About Me</a>
         <a href="index.html">Assignments</a>
@@ -21,60 +21,88 @@
     </nav>
 </header>
 
-<section class="process-hero">
-    <p class="eyebrow">ASSIGNMENT 03 / WEB DEVELOPMENT</p>
-    <h1>Building My <span>Website</span></h1>
-    <p>
-        Documenting my journey of creating a personal portfolio website
-        using HTML and CSS.
-    </p>
-</section>
+<main>
 
-<!-- OVERVIEW -->
+    <!-- HERO -->
+    <section class="website-hero">
+        <p class="website-eyebrow">ASSIGNMENT 03 / WEB DEVELOPMENT</p>
 
-<section class="process-section">
-    <p class="eyebrow">01 / OVERVIEW</p>
-    <h2>Assignment Description</h2>
+        <h1>Building My<br><span>Website.</span></h1>
 
-    <p>
-        The task was to design and develop a personal portfolio website
-        using hand-written HTML and CSS. The website brings together my
-        personal profile, assignments and public speaking journey in
-        one organised digital space.
-    </p>
-</section>
+        <p class="website-hero-text">
+            Documenting my journey of creating a personal portfolio
+            website using HTML and CSS.
+        </p>
 
-<!-- DEVELOPMENT -->
+        <div class="website-hero-bottom">
+            <span>HTML & CSS</span>
+            <span>PROCESS DOCUMENTATION</span>
+            <span>2026</span>
+        </div>
+    </section>
 
-<section class="process-section">
-    <p class="eyebrow">02 / DEVELOPMENT</p>
-    <h2>What I Did</h2>
 
-    <div class="process-steps">
-
-        <div class="process-step">
+    <!-- OVERVIEW -->
+    <section class="website-section website-overview">
+        <div class="website-section-label">
             <span>01</span>
-            <div>
-                <h3>Planning the Website Structure</h3>
-                <p>
-                    I organised the website into different sections:
-                    Home, About Me, Assignments and Public Speaking.
-                    I created separate HTML files for the different pages
-                    and organised them into folders.
-                </p>
-            </div>
+            <p>OVERVIEW</p>
         </div>
 
-        <div class="process-step">
+        <div class="website-section-content">
+            <h2>Assignment<br><span>Description</span></h2>
+
+            <p>
+                The task was to design and develop a personal portfolio website
+                using hand-written HTML and CSS. The website brings together my
+                personal profile, assignments and public speaking journey in
+                one organised digital space.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- DEVELOPMENT -->
+    <section class="website-section website-development">
+        <div class="website-section-label">
             <span>02</span>
-            <div>
-                <h3>Creating the HTML Pages</h3>
-                <p>
-                    I used HTML to build the structure and content of
-                    each page. I added headings, paragraphs, navigation
-                    links and sections to organise the information.
-                </p>
-                <pre><code>&lt;!DOCTYPE html&gt;
+            <p>DEVELOPMENT</p>
+        </div>
+
+        <div class="website-section-content">
+            <h2>What I Did</h2>
+
+            <p class="website-section-intro">
+                From planning the structure to testing and refining the final
+                pages, each stage helped me understand how a website is built.
+            </p>
+
+            <div class="website-process-list">
+
+                <article class="website-process-item">
+                    <span class="website-number">01</span>
+                    <div>
+                        <h3>Planning the Website Structure</h3>
+                        <p>
+                            I organised the website into different sections:
+                            Home, About Me, Assignments and Public Speaking.
+                            I created separate HTML files for the different
+                            pages and organised them into folders.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="website-process-item">
+                    <span class="website-number">02</span>
+                    <div>
+                        <h3>Creating the HTML Pages</h3>
+                        <p>
+                            I used HTML to build the structure and content of
+                            each page. I added headings, paragraphs, navigation
+                            links and sections to organise the information.
+                        </p>
+
+                        <pre><code>&lt;!DOCTYPE html&gt;
 &lt;html lang="en"&gt;
 &lt;head&gt;
     &lt;meta charset="UTF-8"&gt;
@@ -84,326 +112,336 @@
     &lt;h1&gt;Welcome to My Portfolio&lt;/h1&gt;
 &lt;/body&gt;
 &lt;/html&gt;</code></pre>
+                    </div>
+                </article>
+
+                <article class="website-process-item">
+                    <span class="website-number">03</span>
+                    <div>
+                        <h3>Styling with CSS</h3>
+                        <p>
+                            I created an external CSS file called
+                            <strong>style.css</strong> to control the appearance
+                            of the website. I applied colours, typography,
+                            spacing and layout to create a consistent visual
+                            identity across the pages.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="website-process-item">
+                    <span class="website-number">04</span>
+                    <div>
+                        <h3>Connecting the Pages</h3>
+                        <p>
+                            I added navigation links to help visitors move
+                            between the different pages. I also learned to use
+                            relative file paths when linking pages and connecting
+                            the external stylesheet from different folders.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="website-process-item">
+                    <span class="website-number">05</span>
+                    <div>
+                        <h3>Testing with Live Server</h3>
+                        <p>
+                            I used the Live Server extension in Visual Studio Code
+                            to open and preview my website in the browser. This
+                            helped me identify problems and check how my changes
+                            appeared on the actual pages.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="website-process-item">
+                    <span class="website-number">06</span>
+                    <div>
+                        <h3>Improving and Refining the Design</h3>
+                        <p>
+                            I continued adjusting the HTML and CSS to improve
+                            the layout, navigation and consistency of the pages.
+                            I also corrected styling and linking issues as they
+                            appeared during development.
+                        </p>
+                    </div>
+                </article>
+
             </div>
         </div>
+    </section>
 
-        <div class="process-step">
+
+    <!-- DOCUMENTATION -->
+    <section class="website-section website-documentation">
+        <div class="website-section-label">
             <span>03</span>
-            <div>
-                <h3>Styling with CSS</h3>
-                <p>
-                    I created an external CSS file called
-                    <strong>style.css</strong> to control the appearance
-                    of the website. I applied colours, typography,
-                    spacing and layout to create a consistent visual
-                    identity across the pages.
-                </p>
-            </div>
+            <p>DOCUMENTATION</p>
         </div>
 
-        <div class="process-step">
-            <span>04</span>
-            <div>
-                <h3>Connecting the Pages</h3>
-                <p>
-                    I added navigation links to help visitors move
-                    between the different pages. I also learned to use
-                    relative file paths when linking pages and connecting
-                    the external stylesheet from different folders.
-                </p>
-            </div>
-        </div>
+        <div class="website-section-content">
+            <h2>Documenting<br><span>My Progress</span></h2>
 
-        <div class="process-step">
-            <span>05</span>
-            <div>
-                <h3>Testing with Live Server</h3>
-                <p>
-                    I used the Live Server extension in Visual Studio Code
-                    to open and preview my website in the browser. This
-                    helped me identify problems and check how my changes
-                    appeared on the actual pages.
-                </p>
-            </div>
-        </div>
+            <p class="website-section-intro">
+                These screenshots provide visual evidence of my work,
+                from committing and uploading the project to publishing
+                and checking the completed portfolio website.
+            </p>
 
-        <div class="process-step">
-            <span>06</span>
-            <div>
-                <h3>Improving and Refining the Design</h3>
-                <p>
-                    I continued adjusting the HTML and CSS to improve
-                    the layout, navigation and consistency of the pages.
-                    I also corrected styling and linking issues as they
-                    appeared during development.
-                </p>
-            </div>
-        </div>
+            <div class="website-documentation-grid">
 
-    </div>
-</section>
-
-<!-- DOCUMENTATION -->
-
-<section class="process-section">
-    <p class="eyebrow">03 / PROJECT DOCUMENTATION</p>
-    <h2>Documenting My Progress</h2>
-
-    <p>
-        These screenshots provide visual evidence of my work,
-        from committing and uploading the project to publishing
-        and checking the completed portfolio website.
-    </p>
-
-    <div class="process-steps">
-
-        <div class="process-step">
-            <span>01</span>
-            <div>
-                <h3>Committing My Work</h3>
-                <figure>
+                <figure class="website-document-card">
+                    <span class="website-number">01</span>
                     <img src="../images/screenshots/commit.png"
                          alt="Git commit">
                     <figcaption>
-                        Saving the completed website files in Git
-                        using a commit.
+                        <h3>Committing My Work</h3>
+                        <p>Saving the completed website files in Git using a commit.</p>
                     </figcaption>
                 </figure>
-            </div>
-        </div>
 
-        <div class="process-step">
-            <span>02</span>
-            <div>
-                <h3>Pushing to GitHub</h3>
-                <figure>
+                <figure class="website-document-card">
+                    <span class="website-number">02</span>
                     <img src="../images/screenshots/push.png"
                          alt="Pushing files to GitHub">
                     <figcaption>
-                        Uploading the committed project files
-                        to my GitHub repository.
+                        <h3>Pushing to GitHub</h3>
+                        <p>Uploading the committed project files to my GitHub repository.</p>
                     </figcaption>
                 </figure>
-            </div>
-        </div>
 
-        <div class="process-step">
-            <span>03</span>
-            <div>
-                <h3>Home Page</h3>
-                <figure>
+                <figure class="website-document-card">
+                    <span class="website-number">03</span>
                     <img src="../images/screenshots/home%20page.png"
                          alt="Portfolio home page">
                     <figcaption>
-                        The homepage introducing my portfolio
-                        and its main sections.
+                        <h3>Home Page</h3>
+                        <p>The homepage introducing my portfolio and its main sections.</p>
                     </figcaption>
                 </figure>
-            </div>
-        </div>
 
-        <div class="process-step">
-            <span>04</span>
-            <div>
-                <h3>About Me Page</h3>
-                <figure>
+                <figure class="website-document-card">
+                    <span class="website-number">04</span>
                     <img src="../images/screenshots/about.png"
                          alt="About Me page">
                     <figcaption>
-                        Presenting my background, skills
-                        and future aspirations.
+                        <h3>About Me Page</h3>
+                        <p>Presenting my background, skills and future aspirations.</p>
                     </figcaption>
                 </figure>
-            </div>
-        </div>
 
-        <div class="process-step">
-            <span>05</span>
-            <div>
-                <h3>Assignments Page</h3>
-                <figure>
+                <figure class="website-document-card">
+                    <span class="website-number">05</span>
                     <img src="../images/screenshots/assignment.png"
                          alt="Assignments page">
                     <figcaption>
-                        Organising my coursework and
-                        learning documentation.
+                        <h3>Assignments Page</h3>
+                        <p>Organising my coursework and learning documentation.</p>
                     </figcaption>
                 </figure>
-            </div>
-        </div>
 
-        <div class="process-step">
-            <span>06</span>
-            <div>
-                <h3>Website Development Page</h3>
-                <figure>
+                <figure class="website-document-card">
+                    <span class="website-number">06</span>
                     <img src="../images/screenshots/web.png"
                          alt="Website development page">
                     <figcaption>
-                        Presenting the documentation of my
-                        website development process.
+                        <h3>Website Development Page</h3>
+                        <p>Presenting the documentation of my website development process.</p>
                     </figcaption>
                 </figure>
-            </div>
-        </div>
 
-        <div class="process-step">
-            <span>07</span>
-            <div>
-                <h3>Code Editor Page</h3>
-                <figure>
+                <figure class="website-document-card">
+                    <span class="website-number">07</span>
                     <img src="../images/screenshots/code%20editor.png"
                          alt="Code editor documentation">
                     <figcaption>
-                        Showing my code editor setup and
-                        development environment.
+                        <h3>Code Editor Page</h3>
+                        <p>Showing my code editor setup and development environment.</p>
                     </figcaption>
                 </figure>
-            </div>
-        </div>
 
-        <div class="process-step">
-            <span>08</span>
-            <div>
-                <h3>Git and GitHub Page</h3>
-                <figure>
+                <figure class="website-document-card">
+                    <span class="website-number">08</span>
                     <img src="../images/screenshots/git%20and%20github.png"
                          alt="Git and GitHub documentation">
                     <figcaption>
-                        Showing the tools used to manage
-                        and store my project online.
+                        <h3>Git and GitHub Page</h3>
+                        <p>Showing the tools used to manage and store my project online.</p>
                     </figcaption>
                 </figure>
-            </div>
-        </div>
 
-        <div class="process-step">
-            <span>09</span>
-            <div>
-                <h3>Public Speaking Page</h3>
-                <figure>
+                <figure class="website-document-card">
+                    <span class="website-number">09</span>
                     <img src="../images/screenshots/public%20speaking.png"
                          alt="Public Speaking page">
                     <figcaption>
-                        Presenting my Toastmasters experience
-                        and public speaking development.
+                        <h3>Public Speaking Page</h3>
+                        <p>Presenting my Toastmasters experience and public speaking development.</p>
                     </figcaption>
                 </figure>
+
             </div>
         </div>
+    </section>
 
-    </div>
-</section>
 
-<!-- SUMMARY -->
+    <!-- PROJECT SUMMARY -->
+    <section class="website-section website-summary">
+        <div class="website-section-label">
+            <span>04</span>
+            <p>PROJECT SUMMARY</p>
+        </div>
 
-<section class="process-section">
-    <p class="eyebrow">04 / PROJECT SUMMARY</p>
-    <h2>From Zero to a Published Website</h2>
+        <div class="website-section-content">
+            <h2>From Zero to a<br><span>Published Website</span></h2>
 
-    <p>
-        My website development journey began with setting up
-        Git, GitHub and Visual Studio Code. I planned the
-        website structure, created HTML pages, applied CSS
-        styling, organised images and connected the pages
-        through navigation links.
-    </p>
+            <p>
+                My website development journey began with setting up
+                Git, GitHub and Visual Studio Code. I planned the
+                website structure, created HTML pages, applied CSS
+                styling, organised images and connected the pages
+                through navigation links.
+            </p>
 
-    <p>
-        After testing the website locally using Live Server,
-        I saved my work using Git commits and pushed the
-        project to GitHub. Finally, I configured GitHub Pages
-        to publish the website online and checked that all
-        pages were accessible.
-    </p>
+            <p>
+                After testing the website locally using Live Server,
+                I saved my work using Git commits and pushed the
+                project to GitHub. Finally, I configured GitHub Pages
+                to publish the website online and checked that all
+                pages were accessible.
+            </p>
 
-    <h3>Tools and Their Functions</h3>
+            <div class="website-tools">
+                <h3>Tools and Their Functions</h3>
 
-    <ul>
-        <li><strong>HTML:</strong> Creates the structure
-        and content of the website.</li>
+                <div class="website-tools-grid">
+                    <div>
+                        <strong>HTML</strong>
+                        <p>Creates the structure and content of the website.</p>
+                    </div>
 
-        <li><strong>CSS:</strong> Controls colours,
-        typography, spacing and layout.</li>
+                    <div>
+                        <strong>CSS</strong>
+                        <p>Controls colours, typography, spacing and layout.</p>
+                    </div>
 
-        <li><strong>Visual Studio Code:</strong> Provides
-        the environment for writing and managing code.</li>
+                    <div>
+                        <strong>Visual Studio Code</strong>
+                        <p>Provides the environment for writing and managing code.</p>
+                    </div>
 
-        <li><strong>Live Server:</strong> Allows local
-        website preview and testing.</li>
+                    <div>
+                        <strong>Live Server</strong>
+                        <p>Allows local website preview and testing.</p>
+                    </div>
 
-        <li><strong>Git:</strong> Tracks project changes
-        and saves them through commits.</li>
+                    <div>
+                        <strong>Git</strong>
+                        <p>Tracks project changes and saves them through commits.</p>
+                    </div>
 
-        <li><strong>GitHub:</strong> Stores the project
-        repository online.</li>
+                    <div>
+                        <strong>GitHub</strong>
+                        <p>Stores the project repository online.</p>
+                    </div>
 
-        <li><strong>GitHub Pages:</strong> Publishes
-        the website so it can be accessed online.</li>
-    </ul>
+                    <div>
+                        <strong>GitHub Pages</strong>
+                        <p>Publishes the website so it can be accessed online.</p>
+                    </div>
+                </div>
+            </div>
 
-    <p>
-        This process helped me understand how different
-        web development tools work together to transform
-        an idea into a functional website.
-    </p>
-</section>
+            <p class="website-summary-ending">
+                This process helped me understand how different
+                web development tools work together to transform
+                an idea into a functional website.
+            </p>
+        </div>
+    </section>
 
-<!-- CHALLENGES -->
 
-<section class="process-section">
-    <p class="eyebrow">05 / CHALLENGES</p>
-    <h2>Problems and Solutions</h2>
+    <!-- CHALLENGES -->
+    <section class="website-section website-challenges">
+        <div class="website-section-label">
+            <span>05</span>
+            <p>CHALLENGES</p>
+        </div>
 
-    <ul>
-        <li>
-            <strong>Broken page links:</strong> Some pages did not open
-            correctly. I checked the folder structure and corrected
-            the relative file paths.
-        </li>
-        <li>
-            <strong>CSS not appearing:</strong> Some pages lost their
-            styling because the stylesheet path was incorrect. I
-            corrected the link to the external CSS file.
-        </li>
-        <li>
-            <strong>Conflicting CSS rules:</strong> Repeated styles
-            affected the appearance of the website. I reviewed the
-            stylesheet and organised the rules more carefully.
-        </li>
-    </ul>
-</section>
+        <div class="website-section-content">
+            <h2>Problems and<br><span>Solutions</span></h2>
 
-<!-- REFLECTION -->
+            <div class="website-challenge-list">
+                <div>
+                    <h3>01 / Broken page links</h3>
+                    <p>
+                        Some pages did not open correctly. I checked the
+                        folder structure and corrected the relative file paths.
+                    </p>
+                </div>
 
-<section class="process-section">
-    <p class="eyebrow">06 / REFLECTION</p>
-    <h2>What I Learned</h2>
+                <div>
+                    <h3>02 / CSS not appearing</h3>
+                    <p>
+                        Some pages lost their styling because the stylesheet
+                        path was incorrect. I corrected the link to the external CSS file.
+                    </p>
+                </div>
 
-    <p>
-        Through this task, I learned how HTML and CSS work together
-        to create a website. I improved my understanding of page
-        structure, external stylesheets, file organisation, navigation
-        and debugging. I also learned that testing regularly and
-        correcting small errors are important parts of web development.
-    </p>
-</section>
+                <div>
+                    <h3>03 / Conflicting CSS rules</h3>
+                    <p>
+                        Repeated styles affected the appearance of the website.
+                        I reviewed the stylesheet and organised the rules more carefully.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<!-- FUTURE DEVELOPMENT -->
 
-<section class="process-section">
-    <p class="eyebrow">07 / NEXT STEP</p>
-    <h2>Further Development</h2>
+    <!-- REFLECTION -->
+    <section class="website-section website-reflection">
+        <div class="website-section-label">
+            <span>06</span>
+            <p>REFLECTION</p>
+        </div>
 
-    <p>
-        I will continue improving the website by refining the layout,
-        checking responsiveness and adding more projects to my portfolio.
-    </p>
+        <div class="website-section-content">
+            <h2>What I <span>Learned</span></h2>
 
-    <a href="index.html" class="btn">Back to Assignments</a>
-</section>
+            <p>
+                Through this task, I learned how HTML and CSS work together
+                to create a website. I improved my understanding of page
+                structure, external stylesheets, file organisation, navigation
+                and debugging. I also learned that testing regularly and
+                correcting small errors are important parts of web development.
+            </p>
+        </div>
+    </section>
 
-<footer>
+
+    <!-- NEXT STEP -->
+    <section class="website-next">
+        <p class="website-eyebrow">07 / NEXT STEP</p>
+
+        <h2>Still learning.<br><span>Still improving.</span></h2>
+
+        <p>
+            I will continue improving the website by refining the layout,
+            checking responsiveness and adding more projects to my portfolio.
+        </p>
+
+        <a href="index.html" class="website-back-link">
+            Back to Assignments <span>↗</span>
+        </a>
+    </section>
+
+</main>
+
+
+<footer class="website-footer">
     <p>© 2026 Regina. My Learning Journey.</p>
 </footer>
 
